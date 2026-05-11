@@ -1,0 +1,128 @@
+[
+{
+  "directory": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I\"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/include\" -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles/master.dir/master_main.cpp.o -c \"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/master_main.cpp\"",
+  "file": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/master_main.cpp",
+  "output": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/master.dir/master_main.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I\"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/include\" -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles/master.dir/src/DecouverteReseau.cpp.o -c \"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/DecouverteReseau.cpp\"",
+  "file": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/DecouverteReseau.cpp",
+  "output": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/master.dir/src/DecouverteReseau.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I\"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/include\" -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles/master.dir/src/LecteurPhysique.cpp.o -c \"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/LecteurPhysique.cpp\"",
+  "file": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/LecteurPhysique.cpp",
+  "output": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/master.dir/src/LecteurPhysique.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I\"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/include\" -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles/master.dir/src/LecteurPhysiqueDistant.cpp.o -c \"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/LecteurPhysiqueDistant.cpp\"",
+  "file": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/LecteurPhysiqueDistant.cpp",
+  "output": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/master.dir/src/LecteurPhysiqueDistant.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I\"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/include\" -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles/master.dir/src/ConfigReseau.cpp.o -c \"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/ConfigReseau.cpp\"",
+  "file": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/ConfigReseau.cpp",
+  "output": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/master.dir/src/ConfigReseau.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I\"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/include\" -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles/master.dir/src/BDD.cpp.o -c \"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/BDD.cpp\"",
+  "file": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/BDD.cpp",
+  "output": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/master.dir/src/BDD.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I\"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/include\" -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles/master.dir/src/JsonUtil.cpp.o -c \"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/JsonUtil.cpp\"",
+  "file": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/JsonUtil.cpp",
+  "output": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/master.dir/src/JsonUtil.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I\"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/include\" -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles/lecteur.dir/lecteur_main.cpp.o -c \"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/lecteur_main.cpp\"",
+  "file": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/lecteur_main.cpp",
+  "output": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/lecteur.dir/lecteur_main.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I\"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/include\" -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles/lecteur.dir/src/LecteurPhysiqueLocal.cpp.o -c \"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/LecteurPhysiqueLocal.cpp\"",
+  "file": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/LecteurPhysiqueLocal.cpp",
+  "output": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/lecteur.dir/src/LecteurPhysiqueLocal.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I\"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/include\" -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles/lecteur.dir/src/LecteurPhysique.cpp.o -c \"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/LecteurPhysique.cpp\"",
+  "file": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/LecteurPhysique.cpp",
+  "output": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/lecteur.dir/src/LecteurPhysique.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I\"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/include\" -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles/lecteur.dir/src/LecteurPhysiqueDistant.cpp.o -c \"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/LecteurPhysiqueDistant.cpp\"",
+  "file": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/LecteurPhysiqueDistant.cpp",
+  "output": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/lecteur.dir/src/LecteurPhysiqueDistant.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I\"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/include\" -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles/lecteur.dir/src/ConfigReseau.cpp.o -c \"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/ConfigReseau.cpp\"",
+  "file": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/ConfigReseau.cpp",
+  "output": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/lecteur.dir/src/ConfigReseau.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I\"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/include\" -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles/lecteur.dir/src/BDD.cpp.o -c \"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/BDD.cpp\"",
+  "file": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/BDD.cpp",
+  "output": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/lecteur.dir/src/BDD.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I\"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/include\" -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles/lecteur.dir/src/JsonUtil.cpp.o -c \"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/JsonUtil.cpp\"",
+  "file": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/JsonUtil.cpp",
+  "output": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/lecteur.dir/src/JsonUtil.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I\"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/include\" -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles/test_unitaire.dir/tests/test_unitaire.cpp.o -c \"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/tests/test_unitaire.cpp\"",
+  "file": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/tests/test_unitaire.cpp",
+  "output": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/test_unitaire.dir/tests/test_unitaire.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I\"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/include\" -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles/test_unitaire.dir/src/JsonUtil.cpp.o -c \"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/JsonUtil.cpp\"",
+  "file": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/JsonUtil.cpp",
+  "output": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/test_unitaire.dir/src/JsonUtil.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I\"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/include\" -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles/test_unitaire.dir/src/LecteurPhysique.cpp.o -c \"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/LecteurPhysique.cpp\"",
+  "file": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/LecteurPhysique.cpp",
+  "output": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/test_unitaire.dir/src/LecteurPhysique.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I\"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/include\" -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles/test_unitaire.dir/src/LecteurPhysiqueDistant.cpp.o -c \"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/LecteurPhysiqueDistant.cpp\"",
+  "file": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/LecteurPhysiqueDistant.cpp",
+  "output": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/test_unitaire.dir/src/LecteurPhysiqueDistant.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I\"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/include\" -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles/test_unitaire.dir/src/ConfigReseau.cpp.o -c \"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/ConfigReseau.cpp\"",
+  "file": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/ConfigReseau.cpp",
+  "output": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/test_unitaire.dir/src/ConfigReseau.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I\"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/include\" -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles/test_unitaire.dir/src/BDD.cpp.o -c \"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/BDD.cpp\"",
+  "file": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/BDD.cpp",
+  "output": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/test_unitaire.dir/src/BDD.cpp.o"
+},
+{
+  "directory": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug",
+  "command": "/usr/bin/c++ -I\"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/include\" -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles/test_unitaire.dir/src/DecouverteReseau.cpp.o -c \"/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/DecouverteReseau.cpp\"",
+  "file": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/src/DecouverteReseau.cpp",
+  "output": "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/test_unitaire.dir/src/DecouverteReseau.cpp.o"
+}
+]

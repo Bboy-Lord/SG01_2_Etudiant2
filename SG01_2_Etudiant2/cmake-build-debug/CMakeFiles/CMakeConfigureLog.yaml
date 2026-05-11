@@ -1,0 +1,2730 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "/mnt/c/Program Files/Go/bin/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/lenyd/go/bin/"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/"
+      - "/mnt/c/Program Files (x86)/Nmap/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/"
+    searched_directories:
+      - "/usr/local/sbin/uname"
+      - "/usr/local/bin/uname"
+      - "/usr/sbin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+        - "/mnt/c/WINDOWS/System32/OpenSSH/"
+        - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common"
+        - "/mnt/c/Program Files/dotnet/"
+        - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR"
+        - "/mnt/c/Program Files/Go/bin"
+        - "/mnt/c/Program Files/Git/cmd"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/lenyd/go/bin"
+        - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin"
+        - "/mnt/c/Program Files (x86)/Nmap"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Linux - 6.6.87.2-microsoft-standard-WSL2 - x86_64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCompiler.cmake:73 (find_program)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:69 (_cmake_find_compiler)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER"
+    description: "CXX compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "c++"
+      - "CC"
+      - "g++"
+      - "aCC"
+      - "cl"
+      - "bcc"
+      - "xlC"
+      - "icpx"
+      - "icx"
+      - "clang++"
+    candidate_directories:
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "/mnt/c/Program Files/Go/bin/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/lenyd/go/bin/"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/"
+      - "/mnt/c/Program Files (x86)/Nmap/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/"
+    searched_directories:
+      - "/usr/local/sbin/c++"
+      - "/usr/local/bin/c++"
+      - "/usr/sbin/c++"
+    found: "/usr/bin/c++"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+        - "/mnt/c/WINDOWS/System32/OpenSSH/"
+        - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common"
+        - "/mnt/c/Program Files/dotnet/"
+        - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR"
+        - "/mnt/c/Program Files/Go/bin"
+        - "/mnt/c/Program Files/Git/cmd"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/lenyd/go/bin"
+        - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin"
+        - "/mnt/c/Program Files (x86)/Nmap"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/"
+    found: "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+        - "/mnt/c/WINDOWS/System32/OpenSSH/"
+        - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common"
+        - "/mnt/c/Program Files/dotnet/"
+        - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR"
+        - "/mnt/c/Program Files/Go/bin"
+        - "/mnt/c/Program Files/Git/cmd"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/lenyd/go/bin"
+        - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin"
+        - "/mnt/c/Program Files (x86)/Nmap"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/c++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/4.2.2/CompilerIdCXX/a.out
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "/mnt/c/Program Files/Go/bin/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/lenyd/go/bin/"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/"
+      - "/mnt/c/Program Files (x86)/Nmap/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/"
+    found: "/usr/bin/ar"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+        - "/mnt/c/WINDOWS/System32/OpenSSH/"
+        - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common"
+        - "/mnt/c/Program Files/dotnet/"
+        - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR"
+        - "/mnt/c/Program Files/Go/bin"
+        - "/mnt/c/Program Files/Git/cmd"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/lenyd/go/bin"
+        - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin"
+        - "/mnt/c/Program Files (x86)/Nmap"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "/mnt/c/Program Files/Go/bin/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/lenyd/go/bin/"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/"
+      - "/mnt/c/Program Files (x86)/Nmap/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/"
+    found: "/usr/bin/ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+        - "/mnt/c/WINDOWS/System32/OpenSSH/"
+        - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common"
+        - "/mnt/c/Program Files/dotnet/"
+        - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR"
+        - "/mnt/c/Program Files/Go/bin"
+        - "/mnt/c/Program Files/Git/cmd"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/lenyd/go/bin"
+        - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin"
+        - "/mnt/c/Program Files (x86)/Nmap"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "/mnt/c/Program Files/Go/bin/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/lenyd/go/bin/"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/"
+      - "/mnt/c/Program Files (x86)/Nmap/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/"
+    found: "/usr/bin/strip"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+        - "/mnt/c/WINDOWS/System32/OpenSSH/"
+        - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common"
+        - "/mnt/c/Program Files/dotnet/"
+        - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR"
+        - "/mnt/c/Program Files/Go/bin"
+        - "/mnt/c/Program Files/Git/cmd"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/lenyd/go/bin"
+        - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin"
+        - "/mnt/c/Program Files (x86)/Nmap"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "/mnt/c/Program Files/Go/bin/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/lenyd/go/bin/"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/"
+      - "/mnt/c/Program Files (x86)/Nmap/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/"
+    found: "/usr/bin/ld"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+        - "/mnt/c/WINDOWS/System32/OpenSSH/"
+        - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common"
+        - "/mnt/c/Program Files/dotnet/"
+        - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR"
+        - "/mnt/c/Program Files/Go/bin"
+        - "/mnt/c/Program Files/Git/cmd"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/lenyd/go/bin"
+        - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin"
+        - "/mnt/c/Program Files (x86)/Nmap"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "/mnt/c/Program Files/Go/bin/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/lenyd/go/bin/"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/"
+      - "/mnt/c/Program Files (x86)/Nmap/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/"
+    found: "/usr/bin/nm"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+        - "/mnt/c/WINDOWS/System32/OpenSSH/"
+        - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common"
+        - "/mnt/c/Program Files/dotnet/"
+        - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR"
+        - "/mnt/c/Program Files/Go/bin"
+        - "/mnt/c/Program Files/Git/cmd"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/lenyd/go/bin"
+        - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin"
+        - "/mnt/c/Program Files (x86)/Nmap"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "/mnt/c/Program Files/Go/bin/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/lenyd/go/bin/"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/"
+      - "/mnt/c/Program Files (x86)/Nmap/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/"
+    found: "/usr/bin/objdump"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+        - "/mnt/c/WINDOWS/System32/OpenSSH/"
+        - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common"
+        - "/mnt/c/Program Files/dotnet/"
+        - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR"
+        - "/mnt/c/Program Files/Go/bin"
+        - "/mnt/c/Program Files/Git/cmd"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/lenyd/go/bin"
+        - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin"
+        - "/mnt/c/Program Files (x86)/Nmap"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "/mnt/c/Program Files/Go/bin/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/lenyd/go/bin/"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/"
+      - "/mnt/c/Program Files (x86)/Nmap/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/"
+    found: "/usr/bin/objcopy"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+        - "/mnt/c/WINDOWS/System32/OpenSSH/"
+        - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common"
+        - "/mnt/c/Program Files/dotnet/"
+        - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR"
+        - "/mnt/c/Program Files/Go/bin"
+        - "/mnt/c/Program Files/Git/cmd"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/lenyd/go/bin"
+        - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin"
+        - "/mnt/c/Program Files (x86)/Nmap"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "/mnt/c/Program Files/Go/bin/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/lenyd/go/bin/"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/"
+      - "/mnt/c/Program Files (x86)/Nmap/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/"
+    found: "/usr/bin/readelf"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+        - "/mnt/c/WINDOWS/System32/OpenSSH/"
+        - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common"
+        - "/mnt/c/Program Files/dotnet/"
+        - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR"
+        - "/mnt/c/Program Files/Go/bin"
+        - "/mnt/c/Program Files/Git/cmd"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/lenyd/go/bin"
+        - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin"
+        - "/mnt/c/Program Files (x86)/Nmap"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "/mnt/c/Program Files/Go/bin/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/lenyd/go/bin/"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/"
+      - "/mnt/c/Program Files (x86)/Nmap/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/"
+    searched_directories:
+      - "/usr/bin/dlltool"
+      - "/usr/local/sbin/dlltool"
+      - "/usr/local/bin/dlltool"
+      - "/usr/sbin/dlltool"
+      - "/sbin/dlltool"
+      - "/bin/dlltool"
+      - "/usr/games/dlltool"
+      - "/usr/local/games/dlltool"
+      - "/usr/lib/wsl/lib/dlltool"
+      - "/mnt/c/WINDOWS/system32/dlltool"
+      - "/mnt/c/WINDOWS/dlltool"
+      - "/mnt/c/WINDOWS/System32/Wbem/dlltool"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/dlltool"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/dlltool"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/dlltool"
+      - "/mnt/c/Program Files/dotnet/dlltool"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/dlltool"
+      - "/mnt/c/Program Files/Go/bin/dlltool"
+      - "/mnt/c/Program Files/Git/cmd/dlltool"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/dlltool"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/dlltool"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/dlltool"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/dlltool"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/dlltool"
+      - "/mnt/c/Users/lenyd/go/bin/dlltool"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/dlltool"
+      - "/mnt/c/Program Files (x86)/Nmap/dlltool"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/dlltool"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+        - "/mnt/c/WINDOWS/System32/OpenSSH/"
+        - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common"
+        - "/mnt/c/Program Files/dotnet/"
+        - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR"
+        - "/mnt/c/Program Files/Go/bin"
+        - "/mnt/c/Program Files/Git/cmd"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/lenyd/go/bin"
+        - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin"
+        - "/mnt/c/Program Files (x86)/Nmap"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "/mnt/c/Program Files/Go/bin/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/lenyd/go/bin/"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/"
+      - "/mnt/c/Program Files (x86)/Nmap/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/"
+    found: "/usr/bin/addr2line"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+        - "/mnt/c/WINDOWS/System32/OpenSSH/"
+        - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common"
+        - "/mnt/c/Program Files/dotnet/"
+        - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR"
+        - "/mnt/c/Program Files/Go/bin"
+        - "/mnt/c/Program Files/Git/cmd"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/lenyd/go/bin"
+        - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin"
+        - "/mnt/c/Program Files (x86)/Nmap"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "/mnt/c/Program Files/Go/bin/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/lenyd/go/bin/"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/"
+      - "/mnt/c/Program Files (x86)/Nmap/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/"
+    searched_directories:
+      - "/usr/bin/tapi"
+      - "/usr/local/sbin/tapi"
+      - "/usr/local/bin/tapi"
+      - "/usr/sbin/tapi"
+      - "/sbin/tapi"
+      - "/bin/tapi"
+      - "/usr/games/tapi"
+      - "/usr/local/games/tapi"
+      - "/usr/lib/wsl/lib/tapi"
+      - "/mnt/c/WINDOWS/system32/tapi"
+      - "/mnt/c/WINDOWS/tapi"
+      - "/mnt/c/WINDOWS/System32/Wbem/tapi"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/tapi"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/tapi"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/tapi"
+      - "/mnt/c/Program Files/dotnet/tapi"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/tapi"
+      - "/mnt/c/Program Files/Go/bin/tapi"
+      - "/mnt/c/Program Files/Git/cmd/tapi"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/tapi"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/tapi"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/tapi"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/tapi"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/tapi"
+      - "/mnt/c/Users/lenyd/go/bin/tapi"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/tapi"
+      - "/mnt/c/Program Files (x86)/Nmap/tapi"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+        - "/mnt/c/WINDOWS/System32/OpenSSH/"
+        - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common"
+        - "/mnt/c/Program Files/dotnet/"
+        - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR"
+        - "/mnt/c/Program Files/Go/bin"
+        - "/mnt/c/Program Files/Git/cmd"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/lenyd/go/bin"
+        - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin"
+        - "/mnt/c/Program Files (x86)/Nmap"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ar-14.2"
+      - "gcc-ar-14"
+      - "gcc-ar14"
+      - "gcc-ar"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "/mnt/c/Program Files/Go/bin/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/lenyd/go/bin/"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/"
+      - "/mnt/c/Program Files (x86)/Nmap/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/"
+    searched_directories:
+      - "/usr/bin/gcc-ar-14.2"
+      - "/usr/local/sbin/gcc-ar-14.2"
+      - "/usr/local/bin/gcc-ar-14.2"
+      - "/usr/sbin/gcc-ar-14.2"
+      - "/sbin/gcc-ar-14.2"
+      - "/bin/gcc-ar-14.2"
+      - "/usr/games/gcc-ar-14.2"
+      - "/usr/local/games/gcc-ar-14.2"
+      - "/usr/lib/wsl/lib/gcc-ar-14.2"
+      - "/mnt/c/WINDOWS/system32/gcc-ar-14.2"
+      - "/mnt/c/WINDOWS/gcc-ar-14.2"
+      - "/mnt/c/WINDOWS/System32/Wbem/gcc-ar-14.2"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ar-14.2"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/gcc-ar-14.2"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ar-14.2"
+      - "/mnt/c/Program Files/dotnet/gcc-ar-14.2"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ar-14.2"
+      - "/mnt/c/Program Files/Go/bin/gcc-ar-14.2"
+      - "/mnt/c/Program Files/Git/cmd/gcc-ar-14.2"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/gcc-ar-14.2"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/gcc-ar-14.2"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/gcc-ar-14.2"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/gcc-ar-14.2"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ar-14.2"
+      - "/mnt/c/Users/lenyd/go/bin/gcc-ar-14.2"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/gcc-ar-14.2"
+      - "/mnt/c/Program Files (x86)/Nmap/gcc-ar-14.2"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/gcc-ar-14.2"
+    found: "/usr/bin/gcc-ar-14"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+        - "/mnt/c/WINDOWS/System32/OpenSSH/"
+        - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common"
+        - "/mnt/c/Program Files/dotnet/"
+        - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR"
+        - "/mnt/c/Program Files/Go/bin"
+        - "/mnt/c/Program Files/Git/cmd"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/lenyd/go/bin"
+        - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin"
+        - "/mnt/c/Program Files (x86)/Nmap"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ranlib-14.2"
+      - "gcc-ranlib-14"
+      - "gcc-ranlib14"
+      - "gcc-ranlib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "/mnt/c/Program Files/Go/bin/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/lenyd/go/bin/"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/"
+      - "/mnt/c/Program Files (x86)/Nmap/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/"
+    searched_directories:
+      - "/usr/bin/gcc-ranlib-14.2"
+      - "/usr/local/sbin/gcc-ranlib-14.2"
+      - "/usr/local/bin/gcc-ranlib-14.2"
+      - "/usr/sbin/gcc-ranlib-14.2"
+      - "/sbin/gcc-ranlib-14.2"
+      - "/bin/gcc-ranlib-14.2"
+      - "/usr/games/gcc-ranlib-14.2"
+      - "/usr/local/games/gcc-ranlib-14.2"
+      - "/usr/lib/wsl/lib/gcc-ranlib-14.2"
+      - "/mnt/c/WINDOWS/system32/gcc-ranlib-14.2"
+      - "/mnt/c/WINDOWS/gcc-ranlib-14.2"
+      - "/mnt/c/WINDOWS/System32/Wbem/gcc-ranlib-14.2"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/gcc-ranlib-14.2"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/gcc-ranlib-14.2"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/gcc-ranlib-14.2"
+      - "/mnt/c/Program Files/dotnet/gcc-ranlib-14.2"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/gcc-ranlib-14.2"
+      - "/mnt/c/Program Files/Go/bin/gcc-ranlib-14.2"
+      - "/mnt/c/Program Files/Git/cmd/gcc-ranlib-14.2"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/gcc-ranlib-14.2"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/gcc-ranlib-14.2"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/gcc-ranlib-14.2"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/gcc-ranlib-14.2"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/gcc-ranlib-14.2"
+      - "/mnt/c/Users/lenyd/go/bin/gcc-ranlib-14.2"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/gcc-ranlib-14.2"
+      - "/mnt/c/Program Files (x86)/Nmap/gcc-ranlib-14.2"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/gcc-ranlib-14.2"
+    found: "/usr/bin/gcc-ranlib-14"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+        - "/mnt/c/WINDOWS/System32/OpenSSH/"
+        - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common"
+        - "/mnt/c/Program Files/dotnet/"
+        - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR"
+        - "/mnt/c/Program Files/Go/bin"
+        - "/mnt/c/Program Files/Git/cmd"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/lenyd/go/bin"
+        - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin"
+        - "/mnt/c/Program Files (x86)/Nmap"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/mnt/c/Users/lenyd/Desktop/Vid\u00e9o Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-1VLqlc"
+      binary: "/mnt/c/Users/lenyd/Desktop/Vid\u00e9o Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-1VLqlc"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-1VLqlc'
+        
+        Run Build Command(s): /home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/ninja -v cmTC_ee631
+        [1/2] /usr/bin/c++   -fdiagnostics-color=always   -v -o CMakeFiles/cmTC_ee631.dir/CMakeCXXCompilerABI.cpp.o -c /home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Debian 14.2.0-19' --with-bugurl=file:///usr/share/doc/gcc-14/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2,rust --prefix=/usr --with-gcc-major-version-only --program-suffix=-14 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-14-14.2.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/reproducible-path/gcc-14-14.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=3
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 14.2.0 (Debian 14.2.0-19) 
+        COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '-v' '-o' 'CMakeFiles/cmTC_ee631.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ee631.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/14/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_ee631.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fdiagnostics-color=always -fasynchronous-unwind-tables -o /tmp/ccLfTkoR.s
+        GNU C++17 (Debian 14.2.0-19) version 14.2.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 14.2.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.27-GMP
+        
+        warning: MPFR header version 4.2.1 differs from library version 4.2.2.
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/14"
+        ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/14/include-fixed/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/14/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/14/../../../../x86_64-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/include/c++/14
+         /usr/include/x86_64-linux-gnu/c++/14
+         /usr/include/c++/14/backward
+         /usr/lib/gcc/x86_64-linux-gnu/14/include
+         /usr/local/include
+         /usr/include/x86_64-linux-gnu
+         /usr/include
+        End of search list.
+        Compiler executable checksum: a0e1d70a4b6c50c7ed1b3d36dfd3f9a4
+        COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '-v' '-o' 'CMakeFiles/cmTC_ee631.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ee631.dir/'
+         as -v --64 -o CMakeFiles/cmTC_ee631.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccLfTkoR.s
+        GNU assembler version 2.44 (x86_64-linux-gnu) using BFD version (GNU Binutils for Debian) 2.44
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '-v' '-o' 'CMakeFiles/cmTC_ee631.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ee631.dir/CMakeCXXCompilerABI.cpp.'
+        [2/2] : && /usr/bin/c++  -v -Wl,-v CMakeFiles/cmTC_ee631.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_ee631   && :
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Debian 14.2.0-19' --with-bugurl=file:///usr/share/doc/gcc-14/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2,rust --prefix=/usr --with-gcc-major-version-only --program-suffix=-14 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-14-14.2.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/reproducible-path/gcc-14-14.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=3
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 14.2.0 (Debian 14.2.0-19) 
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ee631' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_ee631.'
+         /usr/libexec/gcc/x86_64-linux-gnu/14/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/14/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper -plugin-opt=-fresolution=/tmp/cchd86ut.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_ee631 /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/14 -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/14/../../.. -v CMakeFiles/cmTC_ee631.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o
+        collect2 version 14.2.0
+        /usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/14/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper -plugin-opt=-fresolution=/tmp/cchd86ut.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_ee631 /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/14 -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/14/../../.. -v CMakeFiles/cmTC_ee631.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o
+        GNU ld (GNU Binutils for Debian) 2.44
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ee631' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_ee631.'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/include/c++/14]
+          add: [/usr/include/x86_64-linux-gnu/c++/14]
+          add: [/usr/include/c++/14/backward]
+          add: [/usr/lib/gcc/x86_64-linux-gnu/14/include]
+          add: [/usr/local/include]
+          add: [/usr/include/x86_64-linux-gnu]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/include/c++/14] ==> [/usr/include/c++/14]
+        collapse include dir [/usr/include/x86_64-linux-gnu/c++/14] ==> [/usr/include/x86_64-linux-gnu/c++/14]
+        collapse include dir [/usr/include/c++/14/backward] ==> [/usr/include/c++/14/backward]
+        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/14/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/14/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/include/c++/14;/usr/include/x86_64-linux-gnu/c++/14;/usr/include/c++/14/backward;/usr/lib/gcc/x86_64-linux-gnu/14/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-1VLqlc']
+        ignore line: []
+        ignore line: [Run Build Command(s): /home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/ninja -v cmTC_ee631]
+        ignore line: [[1/2] /usr/bin/c++   -fdiagnostics-color=always   -v -o CMakeFiles/cmTC_ee631.dir/CMakeCXXCompilerABI.cpp.o -c /home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Debian 14.2.0-19' --with-bugurl=file:///usr/share/doc/gcc-14/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 rust --prefix=/usr --with-gcc-major-version-only --program-suffix=-14 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-14-14.2.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/reproducible-path/gcc-14-14.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=3]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 14.2.0 (Debian 14.2.0-19) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '-v' '-o' 'CMakeFiles/cmTC_ee631.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ee631.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/14/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_ee631.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fdiagnostics-color=always -fasynchronous-unwind-tables -o /tmp/ccLfTkoR.s]
+        ignore line: [GNU C++17 (Debian 14.2.0-19) version 14.2.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 14.2.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.27-GMP]
+        ignore line: []
+        ignore line: [warning: MPFR header version 4.2.1 differs from library version 4.2.2.]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/14"]
+        ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/14/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/14/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/14/../../../../x86_64-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/include/c++/14]
+        ignore line: [ /usr/include/x86_64-linux-gnu/c++/14]
+        ignore line: [ /usr/include/c++/14/backward]
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/14/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include/x86_64-linux-gnu]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: a0e1d70a4b6c50c7ed1b3d36dfd3f9a4]
+        ignore line: [COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '-v' '-o' 'CMakeFiles/cmTC_ee631.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ee631.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_ee631.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccLfTkoR.s]
+        ignore line: [GNU assembler version 2.44 (x86_64-linux-gnu) using BFD version (GNU Binutils for Debian) 2.44]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-fdiagnostics-color=always' '-v' '-o' 'CMakeFiles/cmTC_ee631.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ee631.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [[2/2] : && /usr/bin/c++  -v -Wl -v CMakeFiles/cmTC_ee631.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_ee631   && :]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Debian 14.2.0-19' --with-bugurl=file:///usr/share/doc/gcc-14/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 rust --prefix=/usr --with-gcc-major-version-only --program-suffix=-14 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-14-14.2.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/reproducible-path/gcc-14-14.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=3]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 14.2.0 (Debian 14.2.0-19) ]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ee631' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_ee631.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/14/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/14/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper -plugin-opt=-fresolution=/tmp/cchd86ut.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_ee631 /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/14 -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/14/../../.. -v CMakeFiles/cmTC_ee631.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o]
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/14/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/14/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/cchd86ut.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_ee631] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/14] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/14]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib]
+          arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+          arg [-L/lib/../lib] ==> dir [/lib/../lib]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/14/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/14/../../..]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_ee631.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [collect2 version 14.2.0]
+        ignore line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/14/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper -plugin-opt=-fresolution=/tmp/cchd86ut.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_ee631 /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/14 -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/14/../../.. -v CMakeFiles/cmTC_ee631.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o]
+        linker tool for 'CXX': /usr/bin/ld
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/14] ==> [/usr/lib/gcc/x86_64-linux-gnu/14]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib] ==> [/usr/lib]
+        collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+        collapse library dir [/lib/../lib] ==> [/lib]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/14/../../..] ==> [/usr/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/14;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld (GNU Binutils for Debian) 2.44
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/FindPkgConfig.cmake:517 (find_program)"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/FindSQLite3.cmake:61 (find_package)"
+      - "CMakeLists.txt:11 (find_package)"
+    mode: "program"
+    variable: "PKG_CONFIG_EXECUTABLE"
+    description: "pkg-config executable"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "pkg-config"
+      - "pkgconf"
+    candidate_directories:
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "/mnt/c/Program Files/Go/bin/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/lenyd/go/bin/"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/"
+      - "/mnt/c/Program Files (x86)/Nmap/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/bin/"
+      - "/sbin/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/bin/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/sbin/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/sbin/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/sbin/"
+      - "/usr/pkg/"
+      - "/opt/bin/"
+      - "/opt/sbin/"
+      - "/opt/"
+    searched_directories:
+      - "/usr/local/sbin/pkg-config"
+      - "/usr/local/sbin/pkgconf"
+      - "/usr/local/bin/pkg-config"
+      - "/usr/local/bin/pkgconf"
+      - "/usr/sbin/pkg-config"
+      - "/usr/sbin/pkgconf"
+      - "/usr/bin/pkg-config"
+      - "/usr/bin/pkgconf"
+      - "/sbin/pkg-config"
+      - "/sbin/pkgconf"
+      - "/bin/pkg-config"
+      - "/bin/pkgconf"
+      - "/usr/games/pkg-config"
+      - "/usr/games/pkgconf"
+      - "/usr/local/games/pkg-config"
+      - "/usr/local/games/pkgconf"
+      - "/usr/lib/wsl/lib/pkg-config"
+      - "/usr/lib/wsl/lib/pkgconf"
+      - "/mnt/c/WINDOWS/system32/pkg-config"
+      - "/mnt/c/WINDOWS/system32/pkgconf"
+      - "/mnt/c/WINDOWS/pkg-config"
+      - "/mnt/c/WINDOWS/pkgconf"
+      - "/mnt/c/WINDOWS/System32/Wbem/pkg-config"
+      - "/mnt/c/WINDOWS/System32/Wbem/pkgconf"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/pkg-config"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/pkgconf"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/pkg-config"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/pkgconf"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/pkg-config"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/pkgconf"
+      - "/mnt/c/Program Files/dotnet/pkg-config"
+      - "/mnt/c/Program Files/dotnet/pkgconf"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/pkg-config"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/pkgconf"
+      - "/mnt/c/Program Files/Go/bin/pkg-config"
+      - "/mnt/c/Program Files/Go/bin/pkgconf"
+      - "/mnt/c/Program Files/Git/cmd/pkg-config"
+      - "/mnt/c/Program Files/Git/cmd/pkgconf"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/pkg-config"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/pkgconf"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/pkg-config"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/pkgconf"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/pkg-config"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/pkgconf"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/pkg-config"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/pkgconf"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/pkg-config"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/pkgconf"
+      - "/mnt/c/Users/lenyd/go/bin/pkg-config"
+      - "/mnt/c/Users/lenyd/go/bin/pkgconf"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/pkg-config"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/pkgconf"
+      - "/mnt/c/Program Files (x86)/Nmap/pkg-config"
+      - "/mnt/c/Program Files (x86)/Nmap/pkgconf"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/pkg-config"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/pkgconf"
+      - "/usr/local/bin/pkg-config"
+      - "/usr/local/bin/pkgconf"
+      - "/usr/local/sbin/pkg-config"
+      - "/usr/local/sbin/pkgconf"
+      - "/usr/local/pkg-config"
+      - "/usr/local/pkgconf"
+      - "/usr/bin/pkg-config"
+      - "/usr/bin/pkgconf"
+      - "/usr/sbin/pkg-config"
+      - "/usr/sbin/pkgconf"
+      - "/usr/pkg-config"
+      - "/usr/pkgconf"
+      - "/bin/pkg-config"
+      - "/bin/pkgconf"
+      - "/sbin/pkg-config"
+      - "/sbin/pkgconf"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/bin/pkg-config"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/bin/pkgconf"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/sbin/pkg-config"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/sbin/pkgconf"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/pkg-config"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/pkgconf"
+      - "/usr/X11R6/bin/pkg-config"
+      - "/usr/X11R6/bin/pkgconf"
+      - "/usr/X11R6/sbin/pkg-config"
+      - "/usr/X11R6/sbin/pkgconf"
+      - "/usr/X11R6/pkg-config"
+      - "/usr/X11R6/pkgconf"
+      - "/usr/pkg/bin/pkg-config"
+      - "/usr/pkg/bin/pkgconf"
+      - "/usr/pkg/sbin/pkg-config"
+      - "/usr/pkg/sbin/pkgconf"
+      - "/usr/pkg/pkg-config"
+      - "/usr/pkg/pkgconf"
+      - "/opt/bin/pkg-config"
+      - "/opt/bin/pkgconf"
+      - "/opt/sbin/pkg-config"
+      - "/opt/sbin/pkgconf"
+      - "/opt/pkg-config"
+      - "/opt/pkgconf"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+        - "/mnt/c/WINDOWS/System32/OpenSSH/"
+        - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common"
+        - "/mnt/c/Program Files/dotnet/"
+        - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR"
+        - "/mnt/c/Program Files/Go/bin"
+        - "/mnt/c/Program Files/Git/cmd"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/lenyd/go/bin"
+        - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin"
+        - "/mnt/c/Program Files (x86)/Nmap"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/FindSQLite3.cmake:67 (find_path)"
+      - "CMakeLists.txt:11 (find_package)"
+    mode: "path"
+    variable: "SQLite3_INCLUDE_DIR"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "sqlite3.h"
+    candidate_directories:
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "/mnt/c/Program Files/Go/bin/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/lenyd/go/bin/"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/"
+      - "/mnt/c/Program Files (x86)/Nmap/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/"
+      - "/usr/local/include/x86_64-linux-gnu/"
+      - "/usr/local/include/"
+      - "/usr/local/"
+      - "/usr/include/x86_64-linux-gnu/"
+      - "/usr/include/"
+      - "/usr/"
+      - "/include/x86_64-linux-gnu/"
+      - "/include/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/include/x86_64-linux-gnu/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/include/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/"
+      - "/usr/X11R6/include/x86_64-linux-gnu/"
+      - "/usr/X11R6/include/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/include/x86_64-linux-gnu/"
+      - "/usr/pkg/include/"
+      - "/usr/pkg/"
+      - "/opt/include/x86_64-linux-gnu/"
+      - "/opt/include/"
+      - "/opt/"
+      - "/usr/include/X11/"
+    searched_directories:
+      - "/usr/local/sbin/sqlite3.h"
+      - "/usr/local/bin/sqlite3.h"
+      - "/usr/sbin/sqlite3.h"
+      - "/usr/bin/sqlite3.h"
+      - "/sbin/sqlite3.h"
+      - "/bin/sqlite3.h"
+      - "/usr/games/sqlite3.h"
+      - "/usr/local/games/sqlite3.h"
+      - "/usr/lib/wsl/lib/sqlite3.h"
+      - "/mnt/c/WINDOWS/system32/sqlite3.h"
+      - "/mnt/c/WINDOWS/sqlite3.h"
+      - "/mnt/c/WINDOWS/System32/Wbem/sqlite3.h"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/sqlite3.h"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/sqlite3.h"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/sqlite3.h"
+      - "/mnt/c/Program Files/dotnet/sqlite3.h"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/sqlite3.h"
+      - "/mnt/c/Program Files/Go/bin/sqlite3.h"
+      - "/mnt/c/Program Files/Git/cmd/sqlite3.h"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/sqlite3.h"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/sqlite3.h"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/sqlite3.h"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/sqlite3.h"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/sqlite3.h"
+      - "/mnt/c/Users/lenyd/go/bin/sqlite3.h"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/sqlite3.h"
+      - "/mnt/c/Program Files (x86)/Nmap/sqlite3.h"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/sqlite3.h"
+      - "/usr/local/include/x86_64-linux-gnu/sqlite3.h"
+      - "/usr/local/include/sqlite3.h"
+      - "/usr/local/sqlite3.h"
+      - "/usr/include/x86_64-linux-gnu/sqlite3.h"
+    found: "/usr/include/"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+        - "/mnt/c/WINDOWS/System32/OpenSSH/"
+        - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common"
+        - "/mnt/c/Program Files/dotnet/"
+        - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR"
+        - "/mnt/c/Program Files/Go/bin"
+        - "/mnt/c/Program Files/Git/cmd"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/lenyd/go/bin"
+        - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin"
+        - "/mnt/c/Program Files (x86)/Nmap"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_INCLUDE_PATH:
+        - "/usr/include/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/share/cmake-4.2/Modules/FindSQLite3.cmake:74 (find_library)"
+      - "CMakeLists.txt:11 (find_package)"
+    mode: "library"
+    variable: "SQLite3_LIBRARY"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "sqlite3"
+      - "sqlite"
+    candidate_directories:
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "/mnt/c/Program Files/Go/bin/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/lenyd/go/bin/"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/"
+      - "/mnt/c/Program Files (x86)/Nmap/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/"
+      - "/usr/local/lib/x86_64-linux-gnu/"
+      - "/usr/local/lib/"
+      - "/usr/local/"
+      - "/usr/lib/x86_64-linux-gnu/"
+      - "/usr/lib/"
+      - "/usr/"
+      - "/lib/x86_64-linux-gnu/"
+      - "/lib/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/lib/x86_64-linux-gnu/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/lib/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/"
+      - "/usr/X11R6/lib/x86_64-linux-gnu/"
+      - "/usr/X11R6/lib/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/lib/x86_64-linux-gnu/"
+      - "/usr/pkg/lib/"
+      - "/usr/pkg/"
+      - "/opt/lib/x86_64-linux-gnu/"
+      - "/opt/lib/"
+      - "/opt/"
+      - "/usr/lib/X11/"
+    searched_directories:
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "/mnt/c/Program Files/Go/bin/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/lenyd/go/bin/"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/"
+      - "/mnt/c/Program Files (x86)/Nmap/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/"
+      - "/usr/local/lib/x86_64-linux-gnu/"
+      - "/usr/local/lib/"
+      - "/usr/local/"
+    found: "/usr/lib/x86_64-linux-gnu/libsqlite3.so"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+        - "/mnt/c/WINDOWS/System32/OpenSSH/"
+        - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common"
+        - "/mnt/c/Program Files/dotnet/"
+        - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR"
+        - "/mnt/c/Program Files/Go/bin"
+        - "/mnt/c/Program Files/Git/cmd"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/lenyd/go/bin"
+        - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin"
+        - "/mnt/c/Program Files (x86)/Nmap"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+...
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "CMakeLists.txt:15 (find_library)"
+    mode: "library"
+    variable: "SQLITE3_LIB"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "sqlite3"
+    candidate_directories:
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "/mnt/c/Program Files/Go/bin/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/lenyd/go/bin/"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/"
+      - "/mnt/c/Program Files (x86)/Nmap/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/"
+      - "/usr/local/lib/x86_64-linux-gnu/"
+      - "/usr/local/lib/"
+      - "/usr/local/"
+      - "/usr/lib/x86_64-linux-gnu/"
+      - "/usr/lib/"
+      - "/usr/"
+      - "/lib/x86_64-linux-gnu/"
+      - "/lib/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/lib/x86_64-linux-gnu/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/lib/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/"
+      - "/usr/X11R6/lib/x86_64-linux-gnu/"
+      - "/usr/X11R6/lib/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/lib/x86_64-linux-gnu/"
+      - "/usr/pkg/lib/"
+      - "/usr/pkg/"
+      - "/opt/lib/x86_64-linux-gnu/"
+      - "/opt/lib/"
+      - "/opt/"
+      - "/usr/lib/X11/"
+    searched_directories:
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "/mnt/c/Program Files/Go/bin/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/lenyd/go/bin/"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/"
+      - "/mnt/c/Program Files (x86)/Nmap/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/"
+      - "/usr/local/lib/x86_64-linux-gnu/"
+      - "/usr/local/lib/"
+      - "/usr/local/"
+    found: "/usr/lib/x86_64-linux-gnu/libsqlite3.so"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+        - "/mnt/c/WINDOWS/System32/OpenSSH/"
+        - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common"
+        - "/mnt/c/Program Files/dotnet/"
+        - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR"
+        - "/mnt/c/Program Files/Go/bin"
+        - "/mnt/c/Program Files/Git/cmd"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/lenyd/go/bin"
+        - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin"
+        - "/mnt/c/Program Files (x86)/Nmap"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "CMakeLists.txt:16 (find_path)"
+    mode: "path"
+    variable: "SQLITE3_INC"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "sqlite3.h"
+    candidate_directories:
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "/mnt/c/Program Files/dotnet/"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "/mnt/c/Program Files/Go/bin/"
+      - "/mnt/c/Program Files/Git/cmd/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/lenyd/go/bin/"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/"
+      - "/mnt/c/Program Files (x86)/Nmap/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/"
+      - "/usr/local/include/x86_64-linux-gnu/"
+      - "/usr/local/include/"
+      - "/usr/local/"
+      - "/usr/include/x86_64-linux-gnu/"
+      - "/usr/include/"
+      - "/usr/"
+      - "/include/x86_64-linux-gnu/"
+      - "/include/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/include/x86_64-linux-gnu/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/include/"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/"
+      - "/usr/X11R6/include/x86_64-linux-gnu/"
+      - "/usr/X11R6/include/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/include/x86_64-linux-gnu/"
+      - "/usr/pkg/include/"
+      - "/usr/pkg/"
+      - "/opt/include/x86_64-linux-gnu/"
+      - "/opt/include/"
+      - "/opt/"
+      - "/usr/include/X11/"
+    searched_directories:
+      - "/usr/local/sbin/sqlite3.h"
+      - "/usr/local/bin/sqlite3.h"
+      - "/usr/sbin/sqlite3.h"
+      - "/usr/bin/sqlite3.h"
+      - "/sbin/sqlite3.h"
+      - "/bin/sqlite3.h"
+      - "/usr/games/sqlite3.h"
+      - "/usr/local/games/sqlite3.h"
+      - "/usr/lib/wsl/lib/sqlite3.h"
+      - "/mnt/c/WINDOWS/system32/sqlite3.h"
+      - "/mnt/c/WINDOWS/sqlite3.h"
+      - "/mnt/c/WINDOWS/System32/Wbem/sqlite3.h"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/sqlite3.h"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/sqlite3.h"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/sqlite3.h"
+      - "/mnt/c/Program Files/dotnet/sqlite3.h"
+      - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/sqlite3.h"
+      - "/mnt/c/Program Files/Go/bin/sqlite3.h"
+      - "/mnt/c/Program Files/Git/cmd/sqlite3.h"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/sqlite3.h"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/sqlite3.h"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/sqlite3.h"
+      - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps/sqlite3.h"
+      - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin/sqlite3.h"
+      - "/mnt/c/Users/lenyd/go/bin/sqlite3.h"
+      - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin/sqlite3.h"
+      - "/mnt/c/Program Files (x86)/Nmap/sqlite3.h"
+      - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/sqlite3.h"
+      - "/usr/local/include/x86_64-linux-gnu/sqlite3.h"
+      - "/usr/local/include/sqlite3.h"
+      - "/usr/local/sqlite3.h"
+      - "/usr/include/x86_64-linux-gnu/sqlite3.h"
+    found: "/usr/include/"
+    search_context:
+      ENV{PATH}:
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+        - "/mnt/c/WINDOWS/System32/OpenSSH/"
+        - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common"
+        - "/mnt/c/Program Files/dotnet/"
+        - "/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR"
+        - "/mnt/c/Program Files/Go/bin"
+        - "/mnt/c/Program Files/Git/cmd"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/Scripts/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Python312/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Python/Launcher/"
+        - "/mnt/c/Users/lenyd/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/Users/lenyd/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/lenyd/go/bin"
+        - "/mnt/c/Users/lenyd/Desktop/C et C++/CLion 2025.3.1.1/bin"
+        - "/mnt/c/Program Files (x86)/Nmap"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_INCLUDE_PATH:
+        - "/usr/include/X11"
+...
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Linux - 6.6.87.2-microsoft-standard-WSL2 - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/c++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/3.31.6/CompilerIdCXX/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "/usr/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/mnt/c/Users/lenyd/Desktop/Vid\u00e9o Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-eTnMX4"
+      binary: "/mnt/c/Users/lenyd/Desktop/Vid\u00e9o Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-eTnMX4"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-eTnMX4'
+        
+        Run Build Command(s): /home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/ninja -v cmTC_4e221
+        [1/2] /usr/bin/c++   -v -o CMakeFiles/cmTC_4e221.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Debian 14.2.0-19' --with-bugurl=file:///usr/share/doc/gcc-14/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2,rust --prefix=/usr --with-gcc-major-version-only --program-suffix=-14 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-14-14.2.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/reproducible-path/gcc-14-14.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=3
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 14.2.0 (Debian 14.2.0-19) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_4e221.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_4e221.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/14/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_4e221.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -o /tmp/cc58SsGh.s
+        GNU C++17 (Debian 14.2.0-19) version 14.2.0 (x86_64-linux-gnu)
+        	compiled by GNU C version 14.2.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.27-GMP
+        
+        warning: MPFR header version 4.2.1 differs from library version 4.2.2.
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/14"
+        ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/14/include-fixed/x86_64-linux-gnu"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/14/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/14/../../../../x86_64-linux-gnu/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/include/c++/14
+         /usr/include/x86_64-linux-gnu/c++/14
+         /usr/include/c++/14/backward
+         /usr/lib/gcc/x86_64-linux-gnu/14/include
+         /usr/local/include
+         /usr/include/x86_64-linux-gnu
+         /usr/include
+        End of search list.
+        Compiler executable checksum: a0e1d70a4b6c50c7ed1b3d36dfd3f9a4
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_4e221.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_4e221.dir/'
+         as -v --64 -o CMakeFiles/cmTC_4e221.dir/CMakeCXXCompilerABI.cpp.o /tmp/cc58SsGh.s
+        GNU assembler version 2.44 (x86_64-linux-gnu) using BFD version (GNU Binutils for Debian) 2.44
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_4e221.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_4e221.dir/CMakeCXXCompilerABI.cpp.'
+        [2/2] : && /usr/bin/c++  -v -Wl,-v CMakeFiles/cmTC_4e221.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_4e221   && :
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-linux-gnu
+        Configured with: ../src/configure -v --with-pkgversion='Debian 14.2.0-19' --with-bugurl=file:///usr/share/doc/gcc-14/README.Bugs --enable-languages=c,ada,c++,go,d,fortran,objc,obj-c++,m2,rust --prefix=/usr --with-gcc-major-version-only --program-suffix=-14 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32,m64,mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-14-14.2.0/debian/tmp-nvptx/usr,amdgcn-amdhsa=/build/reproducible-path/gcc-14-14.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=3
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 14.2.0 (Debian 14.2.0-19) 
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_4e221' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_4e221.'
+         /usr/libexec/gcc/x86_64-linux-gnu/14/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/14/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper -plugin-opt=-fresolution=/tmp/ccQa5PfZ.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_4e221 /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/14 -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/14/../../.. -v CMakeFiles/cmTC_4e221.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o
+        collect2 version 14.2.0
+        /usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/14/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper -plugin-opt=-fresolution=/tmp/ccQa5PfZ.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_4e221 /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/14 -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/14/../../.. -v CMakeFiles/cmTC_4e221.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o
+        GNU ld (GNU Binutils for Debian) 2.44
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_4e221' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_4e221.'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
+      - "/usr/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/include/c++/14]
+          add: [/usr/include/x86_64-linux-gnu/c++/14]
+          add: [/usr/include/c++/14/backward]
+          add: [/usr/lib/gcc/x86_64-linux-gnu/14/include]
+          add: [/usr/local/include]
+          add: [/usr/include/x86_64-linux-gnu]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/include/c++/14] ==> [/usr/include/c++/14]
+        collapse include dir [/usr/include/x86_64-linux-gnu/c++/14] ==> [/usr/include/x86_64-linux-gnu/c++/14]
+        collapse include dir [/usr/include/c++/14/backward] ==> [/usr/include/c++/14/backward]
+        collapse include dir [/usr/lib/gcc/x86_64-linux-gnu/14/include] ==> [/usr/lib/gcc/x86_64-linux-gnu/14/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include/x86_64-linux-gnu] ==> [/usr/include/x86_64-linux-gnu]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/include/c++/14;/usr/include/x86_64-linux-gnu/c++/14;/usr/include/c++/14/backward;/usr/lib/gcc/x86_64-linux-gnu/14/include;/usr/local/include;/usr/include/x86_64-linux-gnu;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "/usr/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        ignore line: [Change Dir: '/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-eTnMX4']
+        ignore line: []
+        ignore line: [Run Build Command(s): /home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/ninja -v cmTC_4e221]
+        ignore line: [[1/2] /usr/bin/c++   -v -o CMakeFiles/cmTC_4e221.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Debian 14.2.0-19' --with-bugurl=file:///usr/share/doc/gcc-14/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 rust --prefix=/usr --with-gcc-major-version-only --program-suffix=-14 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-14-14.2.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/reproducible-path/gcc-14-14.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=3]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 14.2.0 (Debian 14.2.0-19) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_4e221.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_4e221.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/14/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_4e221.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -o /tmp/cc58SsGh.s]
+        ignore line: [GNU C++17 (Debian 14.2.0-19) version 14.2.0 (x86_64-linux-gnu)]
+        ignore line: [	compiled by GNU C version 14.2.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.27-GMP]
+        ignore line: []
+        ignore line: [warning: MPFR header version 4.2.1 differs from library version 4.2.2.]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring duplicate directory "/usr/include/x86_64-linux-gnu/c++/14"]
+        ignore line: [ignoring nonexistent directory "/usr/local/include/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/14/include-fixed/x86_64-linux-gnu"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/14/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-linux-gnu/14/../../../../x86_64-linux-gnu/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/include/c++/14]
+        ignore line: [ /usr/include/x86_64-linux-gnu/c++/14]
+        ignore line: [ /usr/include/c++/14/backward]
+        ignore line: [ /usr/lib/gcc/x86_64-linux-gnu/14/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include/x86_64-linux-gnu]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: a0e1d70a4b6c50c7ed1b3d36dfd3f9a4]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_4e221.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_4e221.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_4e221.dir/CMakeCXXCompilerABI.cpp.o /tmp/cc58SsGh.s]
+        ignore line: [GNU assembler version 2.44 (x86_64-linux-gnu) using BFD version (GNU Binutils for Debian) 2.44]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_4e221.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_4e221.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [[2/2] : && /usr/bin/c++  -v -Wl -v CMakeFiles/cmTC_4e221.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_4e221   && :]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-linux-gnu]
+        ignore line: [Configured with: ../src/configure -v --with-pkgversion='Debian 14.2.0-19' --with-bugurl=file:///usr/share/doc/gcc-14/README.Bugs --enable-languages=c ada c++ go d fortran objc obj-c++ m2 rust --prefix=/usr --with-gcc-major-version-only --program-suffix=-14 --program-prefix=x86_64-linux-gnu- --enable-shared --enable-linker-build-id --libexecdir=/usr/libexec --without-included-gettext --enable-threads=posix --libdir=/usr/lib --enable-nls --enable-bootstrap --enable-clocale=gnu --enable-libstdcxx-debug --enable-libstdcxx-time=yes --with-default-libstdcxx-abi=new --enable-libstdcxx-backtrace --enable-gnu-unique-object --disable-vtable-verify --enable-plugin --enable-default-pie --with-system-zlib --enable-libphobos-checking=release --with-target-system-zlib=auto --enable-objc-gc=auto --enable-multiarch --disable-werror --enable-cet --with-arch-32=i686 --with-abi=m64 --with-multilib-list=m32 m64 mx32 --enable-multilib --with-tune=generic --enable-offload-targets=nvptx-none=/build/reproducible-path/gcc-14-14.2.0/debian/tmp-nvptx/usr amdgcn-amdhsa=/build/reproducible-path/gcc-14-14.2.0/debian/tmp-gcn/usr --enable-offload-defaulted --without-cuda-driver --enable-checking=release --build=x86_64-linux-gnu --host=x86_64-linux-gnu --target=x86_64-linux-gnu --with-build-config=bootstrap-lto-lean --enable-link-serialization=3]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 14.2.0 (Debian 14.2.0-19) ]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/14/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/14/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/14/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_4e221' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_4e221.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/14/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/14/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper -plugin-opt=-fresolution=/tmp/ccQa5PfZ.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_4e221 /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/14 -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/14/../../.. -v CMakeFiles/cmTC_4e221.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o]
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/14/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/libexec/gcc/x86_64-linux-gnu/14/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/ccQa5PfZ.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-pie] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_4e221] ==> ignore
+          arg [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/14] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/14]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib]
+          arg [-L/lib/x86_64-linux-gnu] ==> dir [/lib/x86_64-linux-gnu]
+          arg [-L/lib/../lib] ==> dir [/lib/../lib]
+          arg [-L/usr/lib/x86_64-linux-gnu] ==> dir [/usr/lib/x86_64-linux-gnu]
+          arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
+          arg [-L/usr/lib/gcc/x86_64-linux-gnu/14/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/14/../../..]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_4e221.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o]
+          arg [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o]
+        ignore line: [collect2 version 14.2.0]
+        ignore line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-linux-gnu/14/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/14/lto-wrapper -plugin-opt=-fresolution=/tmp/ccQa5PfZ.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -o cmTC_4e221 /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/14 -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/14/../../.. -v CMakeFiles/cmTC_4e221.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o]
+        linker tool for 'CXX': /usr/bin/ld
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/Scrt1.o] ==> [/usr/lib/x86_64-linux-gnu/Scrt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crti.o] ==> [/usr/lib/x86_64-linux-gnu/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu/crtn.o] ==> [/usr/lib/x86_64-linux-gnu/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/14] ==> [/usr/lib/gcc/x86_64-linux-gnu/14]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/14/../../../x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/14/../../../../lib] ==> [/usr/lib]
+        collapse library dir [/lib/x86_64-linux-gnu] ==> [/lib/x86_64-linux-gnu]
+        collapse library dir [/lib/../lib] ==> [/lib]
+        collapse library dir [/usr/lib/x86_64-linux-gnu] ==> [/usr/lib/x86_64-linux-gnu]
+        collapse library dir [/usr/lib/../lib] ==> [/usr/lib]
+        collapse library dir [/usr/lib/gcc/x86_64-linux-gnu/14/../../..] ==> [/usr/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;c;gcc_s;gcc]
+        implicit objs: [/usr/lib/x86_64-linux-gnu/Scrt1.o;/usr/lib/x86_64-linux-gnu/crti.o;/usr/lib/gcc/x86_64-linux-gnu/14/crtbeginS.o;/usr/lib/gcc/x86_64-linux-gnu/14/crtendS.o;/usr/lib/x86_64-linux-gnu/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-linux-gnu/14;/usr/lib/x86_64-linux-gnu;/usr/lib;/lib/x86_64-linux-gnu;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.31/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "/usr/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "/usr/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld (GNU Binutils for Debian) 2.44
+...

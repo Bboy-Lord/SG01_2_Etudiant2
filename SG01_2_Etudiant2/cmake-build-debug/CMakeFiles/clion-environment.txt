@@ -1,0 +1,4 @@
+ToolSet: 1.0 (local)Ninja: 1.13.2@/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/ninja
+Options: 
+
+Options:-DCMAKE_MAKE_PROGRAM=/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/ninja

@@ -1,0 +1,3 @@
+/sessions/dreamy-trusting-clarke/mnt/Vidéo Synchrone/SG01_2_Etudiant2/build/CMakeFiles/CMakeScratch/TryCompile-3dKboq/CMakeFiles/cmTC_4f31b.dir
+/sessions/dreamy-trusting-clarke/mnt/Vidéo Synchrone/SG01_2_Etudiant2/build/CMakeFiles/CMakeScratch/TryCompile-3dKboq/CMakeFiles/edit_cache.dir
+/sessions/dreamy-trusting-clarke/mnt/Vidéo Synchrone/SG01_2_Etudiant2/build/CMakeFiles/CMakeScratch/TryCompile-3dKboq/CMakeFiles/rebuild_cache.dir

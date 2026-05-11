@@ -1,0 +1,5 @@
+/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/cmake/linux/x64/bin/cmake -DCMAKE_BUILD_TYPE=Debug -DCMAKE_MAKE_PROGRAM=/home/leny/.cache/JetBrains/RemoteDev/dist/c2662e4f77c0d_CLion-261.22158.190/bin/ninja/linux/x64/ninja -G Ninja -S "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2" -B "/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug"
+-- SQLite3 via find_library : /usr/lib/x86_64-linux-gnu/libsqlite3.so
+-- Configuring done (0.9s)
+-- Generating done (0.9s)
+-- Build files have been written to: /mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug

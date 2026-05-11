@@ -1,0 +1,6 @@
+/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/master.dir
+/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/lecteur.dir
+/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/test_unitaire.dir
+/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/test.dir
+/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/edit_cache.dir
+/mnt/c/Users/lenyd/Desktop/Vidéo Synchrone/SG01_2_Etudiant2/cmake-build-debug/CMakeFiles/rebuild_cache.dir
